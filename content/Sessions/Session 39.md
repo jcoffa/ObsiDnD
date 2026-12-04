@@ -124,4 +124,23 @@ The party receives 350 XP, for a total of 14,530 XP! Onwards to level 7 at 23,00
 
 ## Recap
 
-*What do you want to remember at the start of next session?*
+The Reconstellators find themselves still awkwardly eating dinner after [[NG]]'s recent revelations, only to be joined by the MVPs of awkwardness, [[Kolvar]] and [[Tilly]]. They continue to discuss the morality and consequences of [[NG]]'s decisions into the night and, considering the high emotional state everyone is in, [[NG]] offers to take the first watch alone, placing an *Alarm* on the door while the rest of the party sleeps. 
+
+Not long into his watch he hears whispers on the wind and heads outside, sensing the voice is calling for him specifically. He spots a mechanical child saying something he can't quite understand, but he blinks and it is gone. When he returns inside, he brings a sense of paranoia with him, something is *off* with The Reconstellators.
+
+The next watch is loaded with more conversations about [[NG]]'s choices leading to the destruction of [[The Factory]]. They ask [[Kolvar]] and [[Tilly]] what they would've done in [[NG]]'s shoes; [[Kolvar]] says he would've done the same, but wouldn't make the same decision now knowing about the bad outcome. [[Tilly]], the poor, innocent, sheltered 18-year old that she is, doesn't believe [[NG]] explored all possible solutions for the problem and went to the most drastic answer without asking for help, and [[The Collector|Linus]] points out that now they're here so he has people to ask now.
+
+As the night comes to an end and they prepare to wake [[NG]], the conversation shifts into a mutha-fuckin interrogation as everyone starts grilling each other for personal details. Once [[NG]] is awake they even do their "normal daily ritual" of putting their anti-Doppelganger rocks in a circle to prove they're all really themselves. [[NG]] admits he's super paranoid one of them is a doppelganger, and everyone agrees. [[Tilly]] gets the feeling that none of them are doppelgangers, but something is definitely making them all seem more sketchy than usual.
+
+Since there's not much to do about this feeling, they decide to investigate [[The Factory]]'s office instead, [[Garrison]] choosing to look through [[Furret]]'s eyes to avoid the [[Copper Rot]]. Some incredible rolling from [[The Collector]] and [[NG]] reveals a secret safe in the floor of the office, with a Bill of Sale to [[The Grand Excelcium]] for 150 warforged, 200 automatons and the [[Circlet of Control]], a crown capable of controlling a robot, automaton or warforged. This was an EXPENSIVE order, and it's dated before [[The Grand Excelcium]] even existed publicly. Only one name of note is signed on the Bill, [[Natasha The Dark]], but no one recognizes the name.
+
+They take a peek inside [[The Factory]] through the barricaded windows and see metal entities lurching around in the dark, twitching erratically and reacting to any small sound or movement. There's no PPE for [[Garrison]] :(
+
+[[Furret]] suddenly dashes out of the office, so the party goes outside to check on [[Garrison]], who claims some creature was on top of their home spreading around some green powder and brings it over to show the party. [[Kolvar]] and [[The Collector]] are suddenly struck with the overwhelming feeling that they'll be stabbed in the back by the others, but after some very convincing threats from [[NG]] they agree to follow the party into the forest to find the creature spreading the powder.
+
+They follow the powder trail to an open clearing where it suddenly disappears right in the center, and [[Kolvar]] can see some sort of warbling right at the center of the clearing. [[Tilly]] approaches it, assuming (genuinely) it was another hidden door like the one [[The Baby|Baby Null]] was taken through and reaches her hand out, instead revealing an invisible [[Mind Witness]] with a Nilbog on top, sending them into combat!
+
+[[Kolvar]] manages to take down the [[Mind Witness]] in Round 1 by critting with a *Warlock Smite*, but shortly after falls under the effect of *Nilbogism* along with [[Tilly]], putting a stop to any attacks and a start to an endless stream of compliments for the Nilbog. [[Son]] successfully frightens the creature so it starts to flee, and [[NG]] attempts to catch him in a net several times but misses. Tried and true does work best, and [[Garrison]] finally breaks through his laughing fits to charge at the Nilbog while riding [[Furret]]. Moving at the speed of [vampires playing baseball](https://www.youtube.com/watch?v=qhDPJ7ozL6s), [[Garrison]] ends the combat and the session there, turning the Nilbog to dust.
+
+*Note from Dani*: PLEASE put the Hag Card on the Mind Witness body 
+(also someone DM me when it's time to give [[NG]] his birthday gifts, I have something for him)
