@@ -9,7 +9,7 @@ created: 2026-08-23 23:26
 - **Currently Carried By:** N/A
 - **Requires Attunement?** No
 - **Travel Speed:** 3 hexes per day
-- **Fuel Remaining:** 49 hexes
+- **Fuel Remaining:** 39 hexes
 
 ---
 
@@ -37,13 +37,14 @@ After 7 days, the hireling can provide *up to* 3 accurate pieces of information 
 
 #### Tracking
 
-- **Current research task:** None
-- **Date started on task (takes 7 days)**: N/A
+- **Current research task:** [[Gobbo]]
+- **Date started on task (takes 7 days)**: Excelcium 134 - Growth's Dawn 29
 
 >[!info]- Research History
 >
 >- [[Session 38#The Last Bit of Travel|Session 38 > The Great Reset]]
 >- [[Session 38#The Last Bit of Travel|Session 38 > The Unseelie Queen]]
+>- [[Session 40#Travel to Weavewind|Session 40 > The Grand Excelcium]]
 
 ### Storehouse
 

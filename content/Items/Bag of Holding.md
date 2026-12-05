@@ -42,6 +42,8 @@ A patchy leather bag with a face sewn into it. This was [[Session 17#The Party L
 - Seer Robot in a Net ([[Session 29#Garrison 's Back!|From Session 29]])
 - 12-pack of variety Globon Chill ([[Session 37#Dungeons and Drinking|From Session 37]])
 	- Includes a single *Euphoria*-flavour bottle
+- [[Black Ring of Selective Protection]]
+	- *[[The Collector]] and [[Kolvar]] are the only ones who know this is in the bag.*
 
 ### Scrolls
 
@@ -54,3 +56,4 @@ A patchy leather bag with a face sewn into it. This was [[Session 17#The Party L
 - Scroll of [*Ice Storm*](https://5e.tools/spells.html#ice%20storm_xphb) **(!4)**
 - Scroll of [*Animate Dead*](https://5e.tools/spells.html#animate%20dead_xphb)
 - Scroll of [*Protection from Evil and Good*](https://5e.tools/spells.html#protection%20from%20evil%20and%20good_xphb)
+- Scroll of [Revivify](https://5e.tools/spells.html#revivify_xphb)

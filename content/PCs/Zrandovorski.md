@@ -23,8 +23,8 @@ created: 2026-01-08 18:18
 
 Every **Long Rest**, roll 2d20 and replace the numbers that are here with those new rolls.
 
-- [x] 4
-- [x] 6
+- [ ] ?
+- [ ] ?
 
 ## Spellcasting
 
@@ -33,7 +33,7 @@ Every **Long Rest**, roll 2d20 and replace the numbers that are here with those 
 - **Spell Slots (Used/Total):**
 	1. 1/4
 		- Usually begins the day with 1 used due to *[Mage Armour](https://5e.tools/spells.html#mage%20armor_xphb)*.
-	2. 3/3
+	2. 0/3
 	3. 0/2
 - [ ] **Used free [*Shield*](https://5e.tools/spells.html#shield_xphb) spell from [Magic Initiate](https://5e.tools/feats.html#magic%20initiate_xphb)?**
 
@@ -101,14 +101,18 @@ Every **Long Rest**, roll 2d20 and replace the numbers that are here with those 
 |      |  2  | Augury                        | 1 minute     | Self   | `-RVSM` | `M`: *Divinatory tokens worth 25+ GP*                    | [Divination Savant](https://5e.tools/classes.html#wizard_xphb,state:feature=s2-0~sub_diviner_xphb=b1) | [PHB 244](https://5e.tools/spells.html#augury_xphb)                                |
 |      |  2  | Blindness/Deafness            | Action       | 120 ft | `--V--` | Lasts 1 minute                                           | Copied from Scroll                                                                                    | [PHB 248](https://5e.tools/spells.html#blindness%2fdeafness_xphb)                  |
 |      |  2  | Darkness                      | Action       | 60 ft  | `--V-M` | `M`: *bat fur and cloth*                                 | Copied from scroll                                                                                    | [PHB 260](https://5e.tools/spells.html#darkness_xphb)                              |
-|  Y   |  2  | Gentle Repose                 | Action       | Touch  | `-RVSM` | `M`: *2 Copper, consumed*                                |                                                                                                       | [PHB 278](https://5e.tools/spells.html#gentle%20repose_xphb)                       |
+|      |  2  | Fly                           | Action       | Touch  | `C-VSM` | `M`: *a feather*                                         | Copied from scroll                                                                                    | [PHB 276](https://5e.tools/spells.html#fly_xphb)                                   |
+|      |  2  | Gentle Repose                 | Action       | Touch  | `-RVSM` | `M`: *2 Copper, consumed*                                |                                                                                                       | [PHB 278](https://5e.tools/spells.html#gentle%20repose_xphb)                       |
+|      |  2  | Knock                         | Action       | 60 ft  | `--V--` | Makes sound heard 300 ft away                            |                                                                                                       | [PHB 290](https://5e.tools/spells.html#knock_xphb)                                 |
 |      |  2  | Locate Object                 | Action       | Self   | `C-VSM` |                                                          | [Divination Savant](https://5e.tools/classes.html#wizard_xphb,state:feature=s2-0~sub_diviner_xphb=b1) | [PHB 293](https://5e.tools/spells.html#locate%20object_xphb)                       |
 |  Y   |  2  | Misty Step                    | Bonus        | Self   | `--V--` | Teleport 30 ft                                           | Copied from scroll                                                                                    | [PHB 299](https://5e.tools/spells.html#misty%20step_xphb)                          |
 |  Y   |  2  | Shatter                       | Action       | 60 ft  | `--VSM` |                                                          |                                                                                                       | [PHB 316](https://5e.tools/spells.html#shatter_xphb)                               |
 |      |  3  | Animate Dead                  | 1 minute     | 10 ft  | `--VSM` | `M`: *drop of blood, piece of flesh, pinch of bone dust* | Copied from scroll                                                                                    | [PHB 240](https://5e.tools/spells.html#animate%20dead_xphb)                        |
 |  Y   |  3  | Counterspell                  | Reaction     | 60 ft  | `---S-` |                                                          |                                                                                                       | [PHB 258](https://5e.tools/spells.html#counterspell_xphb)                          |
 |  Y   |  3  | Fireball                      | Action       | 150 ft | `--VSM` | `M`: *Bat guano and sulfur*                              |                                                                                                       | [PHB 274](https://5e.tools/spells.html#fireball_xphb)                              |
+|  Y   |  3  | Haste                         | Action       | 30 ft  | `C-VSM` | Lasts 1 minute                                           |                                                                                                       | [PHB 284](https://5e.tools/spells.html#haste_xphb)                                 |
 |      |  3  | Sending                       | Action       | Inf    | `--VSM` | `M`: *Copper wire*                                       | [Divination Savant](https://5e.tools/classes.html#wizard_xphb,state:feature=s2-0~sub_diviner_xphb=b1) | [PHB 314](https://5e.tools/spells.html#sending_xphb)                               |
+|      |  3  | Tongues                       | Action       | Touch  | `--V-M` | `M`: *a miniature ziggurat*                              | [Divination Savant](https://5e.tools/classes.html#wizard_xphb,state:feature=s2-0~sub_diviner_xphb=b1) | [PHB 334](https://5e.tools/spells.html#tongues_xphb)                               |
 |      |  3  | Water Breathing               | Action       | 30 ft  | `-RVSM` | `M`: *a short reed*<br>Lasts 24 hours                    | Copied from scroll                                                                                    | [PHB 340](https://5e.tools/spells.html#water%20breathing_xphb)                     |
 
 ## Items
