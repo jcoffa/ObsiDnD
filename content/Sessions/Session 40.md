@@ -87,7 +87,7 @@ created: 2026-12-04 18:12
 	- **Fifth: Spore Release**. The spiderbot begins tearing into the mushroom, stabbing it repeatedly with the sharp spines at the end of its legs. Spores start spewing out everywhere.
 	- [[Zrandovorski]] suspects that the actual physical growth on the robots will take a significant amount of time until it becomes outwardly noticeable.
 - [[Kolvar]] brings up an interesting point in that the [[Copper Rot]] doesn't eat any arbitrary metal. As [[NG]] confirms, if it did, then the entire [[The Factory|Factory]] would have long since been a giant mushroom by now. And seeing how this is obviously not the case, [[NG]] suspects that [[Copper Rot]] specifically targets *mechanical energy*.
-- [[The Collector]] wants to check if Acid works against the spiderbot. It does. Not sure what the point of that was.
+- [[The Collector]] wants to check if Acid works against the spiderbot. It does. Not sure what the point of that was. (Brodie note: It's called experimenting!)
 - [[The Collector]], continuing the scientific method, re-summons [[Son]] and has him eat the mushroom in the box. He does so, complaining it tastes awful. But nothing really happens to him; he overall feels fine. It looks like [[Copper Rot]] truly does not have any effect on organic matter.
 - The Reconstellators kind of spin their wheels for a while, trying to figure out a path forward but not quite sure what to do. [[NG]] fashions more divider boxes and covers the bot with various different materials.
 	- Oil: no difference between the unprotected one.
@@ -100,7 +100,7 @@ created: 2026-12-04 18:12
 
 - Before the party heads back to the [[Polaris]], they spend the night at [[NG]] and [[Garrison]]'s home before they leave.
 - [[NG]] serves the party a cake that he baked, cutting it into 6 equal slices... and then slicing one of them in half for [[The Collector]] to have a moral quandry about whether to eat both mini-slices or to share with [[Son]].
-- [[Son]] gifts [[NG]] a stick shaped like his gun.
+- [[Son]] gifts [[NG]] a stick shaped like ~~his~~ a gun.
 - [[Zrandovorski]] is not used to the culture surrounding birthdays as Goblin society in [[The Frozen March]] does not place much cultural significance on reaching a new birthday. [[Son]] explained to him that "you're supposed to wrap a gift box and give it to them". So [[Zrandovorski]] has procured a lidded box and wrapped it with blank parchment. There is nothing inside the box; he grossly misunderstood [[Son]] vague instructions. He is horrified when [[NG]] begins "destroying" (unwrapping) the box, but [[NG]] mends it in a hurry once he realizes what's happening.
 - [[Kolvar]]'s gift is a highly dramatized rendition of the origin story of how the *Fashioned*, [[NG]]'s favourite drink, came to be.
 	- Back in the old days, they thought they had created every drink that could ever be invented. But one man. John Fashioned, thought he could invent a new drink never before seen.
@@ -118,8 +118,8 @@ created: 2026-12-04 18:12
 - [[Kolvar]] goes invisible and investigates in the forest. They find a ring on the ground that latches onto his finger. They receive a vision of a large kenku with an enormous broadsword and 2 lead boxes affixed to their hips.
 	- *The know this to be DB; the previous character of Dani (of [[Tilly]] fame) from Campaign 2. They first suspected this back in [[Session 38#I Preferred the Squeakquel|Session 38]]*.
 	- This ring is the [[Black Ring of Selective Protection]].
-- 
-
+- [[The Collector]] removes the ring from Kolvar with Remove Curse, and has it attach to himself. The vision of the Kenku is played now slightly after the events of the Kenku's fight. Believing this ring could be useful in the future, he Remove Curses himself and drops the ring into the [[Bag of Holding]] without informing the sleeping party members of the events.
+ 
 ### Travel to Weavewind
 
 - The journey is 12.33 days (3.33 of which are in flight) through a clever route to fly Northeast over the skinny landmass to save them around 3 extra weeks of sailing. So the party has a bunch of downtime!
