@@ -70,8 +70,8 @@ created: 2026-12-04 18:12
 
 #### Round 1
 
-- [[Zrandovorski]] is able to use a Magic Action to bring the *Mage Hand* back and deposit the [[Copper Rot]] into the [[Bag of Holding]]. He uses his Bonus Action to teleport back out with *Misty Step*. And that ends the very short combat with nothing else important to write do-
-- [[Son]] rolled like shit for initiative so he gets pummelled by rotbots for a solid 6 seconds. The hallway outside the office sounds like a blender as [[Son]] screams and dies a horrible death.
+- [[Zrandovorski]] is able to use a Magic Action to bring the *Mage Hand* back and deposit the [[Copper Rot]] into the [[Bag of Holding]]. He uses his Bonus Action to teleport back out with *Misty Step*. And that ends the very short combat with nothing else important to write down!
+- ... is what *would* have happened if [[Son]] didn't roll like shit for initiative. As punishment for getting unlucky, he gets pummelled by rotbots for a solid 6 seconds. The hallway outside the office sounds like a blender as [[Son]] screams and dies a horrible death.
 - The office crew is able to get a good look at what a rotbot looks like. The [[Copper Rot]] looks like it fuses onto the metal of the rotbots and makes them look like metal zombies. Their structural integrity is significantly compromised as the joints and bolts that attach their parts is weakened by the [[Copper Rot]].
 
 ### Experimenting With Mushrooms
@@ -99,9 +99,9 @@ created: 2026-12-04 18:12
 ### Happy Birthday [[NG]]
 
 - Before the party heads back to the [[Polaris]], they spend the night at [[NG]] and [[Garrison]]'s home before they leave.
-- [[NG]] serves the party a cake that he baked, cutting it into 6 equal slices... and then slicing one of them in half for [[The Collector]] to have a moral quandry about whether to eat both mini-slices or to share with [[Son]].
-- [[Son]] gifts [[NG]] a stick shaped like ~~his~~ a gun.
-- [[Zrandovorski]] is not used to the culture surrounding birthdays as Goblin society in [[The Frozen March]] does not place much cultural significance on reaching a new birthday. [[Son]] explained to him that "you're supposed to wrap a gift box and give it to them". So [[Zrandovorski]] has procured a lidded box and wrapped it with blank parchment. There is nothing inside the box; he grossly misunderstood [[Son]] vague instructions. He is horrified when [[NG]] begins "destroying" (unwrapping) the box, but [[NG]] mends it in a hurry once he realizes what's happening.
+- [[NG]] serves the party a cake that he baked, cutting it into 6 equal slices... and then slicing one of them in half for [[The Collector]] to have a moral quandary about whether to eat both mini-slices or to share with [[Son]].
+- [[Son]] gifts [[NG]] a stick shaped like a gun.
+- [[Zrandovorski]] is not used to the culture surrounding birthdays as Goblin society in [[The Frozen March]] does not place much cultural significance on reaching a new birthday. [[Son]] explained to him that "you're supposed to wrap a gift box and give it to them". So [[Zrandovorski]] has procured a lidded box and wrapped it with blank parchment. There is nothing inside the box; he grossly misunderstood [[Son]] vague instructions. He is horrified when [[NG]] begins "destroying" (unwrapping) the box, but [[NG]] mends it in a hurry once he realizes what's happening. [[Zrandovorski]] is satisfied after the "gift" is mended.
 - [[Kolvar]]'s gift is a highly dramatized rendition of the origin story of how the *Fashioned*, [[NG]]'s favourite drink, came to be.
 	- Back in the old days, they thought they had created every drink that could ever be invented. But one man. John Fashioned, thought he could invent a new drink never before seen.
 	- Mrs. Fashioned never believed in him, pleading him to stop this madness and return to his senses.
@@ -114,12 +114,23 @@ created: 2026-12-04 18:12
 
 ### The Watch
 
+#### Watch 1
+
 - The party camps out in the woods that night on the way back to [[Polaris]]. [[Kolvar]] and [[The Collector]] take first watch, rolling a 69 on the d100 with a 10 for Perception. An hour into their watch, they hear footsteps in the woods nearby. Oddly enough, it doesn't sounds like it's getting any closer *or* farther away. The two debate, and then argue about what to do. For some reason [[The Collector]] *really* wants to call out to it.
 - [[Kolvar]] goes invisible and investigates in the forest. They find a ring on the ground that latches onto his finger. They receive a vision of a large kenku with an enormous broadsword and 2 lead boxes affixed to their hips.
-	- *The know this to be DB; the previous character of Dani (of [[Tilly]] fame) from Campaign 2. They first suspected this back in [[Session 38#I Preferred the Squeakquel|Session 38]]*.
+	- *The **Players** know this to be DB; the previous character of Dani (of [[Tilly]] fame) from Campaign 2. They first suspected this back in [[Session 38#I Preferred the Squeakquel|Session 38]]. The **Characters** have no idea!*
 	- This ring is the [[Black Ring of Selective Protection]].
-- [[The Collector]] removes the ring from Kolvar with Remove Curse, and has it attach to himself. The vision of the Kenku is played now slightly after the events of the Kenku's fight. Believing this ring could be useful in the future, he Remove Curses himself and drops the ring into the [[Bag of Holding]] without informing the sleeping party members of the events.
- 
+- [[The Collector]] removes the ring from Kolvar with *Remove Curse*, and puts it on himself. The vision of the Kenku is played now slightly after the events of the Kenku's fight. Believing this ring could be useful in the future, he *Remove Curse*s himself and drops the ring into the [[Bag of Holding]] without informing the sleeping party members of the events.
+
+#### Watch 2
+
+- During the other watch, [[NG]], [[Garrison]], and [[Zrandovorski]] have a much less eventful time and use the opportunity to converse.
+- [[NG]] asks [[Zrandovorski]] more about the birthday culture in [[The Frozen March]], as he'd never heard of a society that places almost 0 cultural importance on birthdays.
+- [[Zrandovorski]] explains that the concept is pretty foreign to him, so he's not sure how to explain it. This "birthday-less culture" was the norm even before Goblin society was exiled to [[The Frozen March]]. Some goblins will remember their birthday and make an effort to do something they enjoy on that day, but it's never a big party or social event. Some of [[Zrandovorski]]'s birthdays were spent hunting, not because he particularly enjoys it, but because hunting was an integral part of survival in goblin society and needed to be done often. He would rather be reading during those times.
+- [[NG]] thinks on this answer for a bit, before taking out a set of whittling tools and a small block of wood. He whittles [[Zrandovorski]] an anatomically-correct scale model of a Snow Rat and gifts it to him, "to catch up on all your missed birthdays".
+- [[Zrandovorski]] thanks [[NG]] but doesn't seem to really know what to do with it, even straight up asking [[NG]] what he's meant to use the figure for. [[NG]] explains that he can carry it with him in a safe place to remember the time he's spent with the party. [[Zrandovorski]] marvels at the anatomical accuracy of [[NG]]'s model, noticing the thorough attention to detail on the fuzzy underside of the rat such that only the very bottoms of their paws are visible.
+- He carefully places it on top of his staff, and then stares at the model for the remaining 3 hours of their watch.
+
 ### Travel to Weavewind
 
 - The journey is 12.33 days (3.33 of which are in flight) through a clever route to fly Northeast over the skinny landmass to save them around 3 extra weeks of sailing. So the party has a bunch of downtime!
@@ -137,6 +148,12 @@ created: 2026-12-04 18:12
 #### [[NG]]
 
 - [[NG]] can use *Create Homunculus* to make a little robot servant. It's a small red construct with a large belly and two horns, which he names [[Unit 501V]], or just V for short. Thomas was very pleased with this name as he came up with the name on the drive over to the session.
+
+>[!info]- [Peter Explains the Joke](https://knowyourmeme.com/memes/peter-griffin-explains-the-joke)
+>
+>`501V` kinda looks like `SON` in [leetspeak](https://en.wikipedia.org/wiki/Leet). It's more obvious if you physically write out `501V` on a piece of paper with all of the characters very close together so that the `1` and the `V` come together to kind of look like an `N`.
+>
+>To top it off, [[NG]] has his homunculus resemble [[Son]]'s usual Quasit form as well; complete with a slightly chubby figure and a set of horns.
 
 ### Welcome to Weavewind
 

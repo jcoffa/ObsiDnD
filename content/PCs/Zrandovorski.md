@@ -43,6 +43,7 @@ Every **Long Rest**, roll 2d20 and replace the numbers that are here with those 
 	- Can find Wizard spells from spell scrolls, or other Wizard's spellbooks.
 - *[Magic Initiate (PHB 201)](https://5e.tools/feats.html#magic%20initiate_xphb)* feat (Wizard) grants two Wizard cantrips and one level 1 Wizard spell that I can cast once for free per Long Rest.
 - [Divination Savant (PHB 173)](https://5e.tools/classes.html#wizard_xphb,state:feature=s2-0~sub_diviner_xphb=b1) allows me to learn a divination spell whenever I gain access to a new spell level. These spells are marked as such in the **Source** column and are separate from the usual +2 Wizard spells learned each level up.
+	- The spell *does not* have to be the same level as the spell level I just unlocked (i.e. it can of any level I currently have spell slots for).
 
 ### Spell List
 
@@ -61,11 +62,11 @@ Every **Long Rest**, roll 2d20 and replace the numbers that are here with those 
 > - Y = **Y**es, this spell is prepared
 > - A = This spell is **A**lways prepared and doesn't count towards the amount of spells I can prepare
 > 	- The spell is either a cantrip or received as part of a feature which specifies the spell doesn't count against the prepared limit
-> - (empty) = This spell is not prepared and can therefore only be cast as a Ritual if the spell has the `R`itual tag.
+> - (empty) = This spell is not prepared and can therefore only be cast as a [Ritual](https://5e.tools/variantrules.html#ritual_xphb) if the spell has the `R`itual tag.
 >
 > **`CRVSM`:**
 > - `C` = Requires Concentration
-> - `R` = Can be cast as a Ritual (spell doesn't need to be prepared since I'm a Wizard)
+> - `R` = Can be cast as a [Ritual](https://5e.tools/variantrules.html#ritual_xphb) (spell doesn't need to be prepared since I'm a Wizard)
 > - `V` = Verbal casting component
 > - `S` = Somatic casting component
 > - `M` = Material casting component (**Notes** column will contain the material if it has a GP cost or is consumed)
@@ -112,7 +113,6 @@ Every **Long Rest**, roll 2d20 and replace the numbers that are here with those 
 |  Y   |  3  | Fireball                      | Action       | 150 ft | `--VSM` | `M`: *Bat guano and sulfur*                              |                                                                                                       | [PHB 274](https://5e.tools/spells.html#fireball_xphb)                              |
 |  Y   |  3  | Haste                         | Action       | 30 ft  | `C-VSM` | Lasts 1 minute                                           |                                                                                                       | [PHB 284](https://5e.tools/spells.html#haste_xphb)                                 |
 |      |  3  | Sending                       | Action       | Inf    | `--VSM` | `M`: *Copper wire*                                       | [Divination Savant](https://5e.tools/classes.html#wizard_xphb,state:feature=s2-0~sub_diviner_xphb=b1) | [PHB 314](https://5e.tools/spells.html#sending_xphb)                               |
-|      |  3  | Tongues                       | Action       | Touch  | `--V-M` | `M`: *a miniature ziggurat*                              | [Divination Savant](https://5e.tools/classes.html#wizard_xphb,state:feature=s2-0~sub_diviner_xphb=b1) | [PHB 334](https://5e.tools/spells.html#tongues_xphb)                               |
 |      |  3  | Water Breathing               | Action       | 30 ft  | `-RVSM` | `M`: *a short reed*<br>Lasts 24 hours                    | Copied from scroll                                                                                    | [PHB 340](https://5e.tools/spells.html#water%20breathing_xphb)                     |
 
 ## Items

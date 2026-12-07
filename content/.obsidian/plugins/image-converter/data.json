@@ -38,6 +38,7 @@
   "quality": 100,
   "colorDepth": 1,
   "pngquantQuality": "65-80",
+  "pngquantExecutablePath": "",
   "ffmpegExecutablePath": "",
   "ffmpegCrf": 23,
   "ffmpegPreset": "medium",
@@ -231,9 +232,12 @@
   },
   "resizeCursorLocation": "none",
   "dropPasteCursorLocation": "back",
+  "enableDropPaste": true,
   "neverProcessFilenames": "",
   "modalBehavior": "never",
   "singleImageModalSettings": {
+    "revertToOriginalIfLarger": true,
+    "minimumCompressionSavingsInKB": 30,
     "conversionPresetName": "WEBP",
     "outputFormat": "WEBP",
     "quality": 90,
@@ -259,6 +263,9 @@
   "ProcessCurrentNoteskipImagesInTargetFormat": false,
   "ProcessCurrentNoteEnlargeOrReduce": "Always",
   "ProcessCurrentNoteSkipFormats": "tif,tiff,heic",
+  "ProcessCurrentNoteIgnoreFolders": "",
+  "ProcessCurrentNoteRevertToOriginalIfLarger": true,
+  "ProcessCurrentNoteMinimumCompressionSavingsInKB": 30,
   "ProcessAllVaultconvertTo": "disabled",
   "ProcessAllVaultquality": 0.75,
   "ProcessAllVaultResizeModalresizeMode": "None",
@@ -268,6 +275,8 @@
   "ProcessAllVaultEnlargeOrReduce": "Always",
   "ProcessAllVaultSkipFormats": "",
   "ProcessAllVaultskipImagesInTargetFormat": false,
+  "ProcessAllVaultRevertToOriginalIfLarger": true,
+  "ProcessAllVaultMinimumCompressionSavingsInKB": 30,
   "annotationPresets": {
     "drawing": [
       {
@@ -337,12 +346,14 @@
     ]
   },
   "isImageAlignmentEnabled": false,
-  "imageAlignment_cacheCleanupInterval": 3600000,
-  "imageAlignment_cacheLocation": "plugin",
+  "imageAlignmentDefaultAlignment": "none",
+  "imageAlignmentCacheCleanupInterval": 3600000,
+  "imageAlignmentCacheLocation": "config",
   "isDragResizeEnabled": true,
   "isScrollResizeEnabled": true,
   "isDragAspectRatioLocked": false,
   "isResizeInReadingModeEnabled": false,
+  "disableObsidianImageSelectionOnClick": false,
   "resizeSensitivity": 0.1,
   "scrollwheelModifier": "Shift",
   "isImageResizeEnbaled": false,
@@ -351,7 +362,9 @@
   },
   "enableContextMenu": true,
   "showSpaceSavedNotification": true,
+  "metadataMode": "keep-all",
   "revertToOriginalIfLarger": true,
+  "minimumCompressionSavingsInKB": 30,
   "enableImageCaptions": false,
   "skipCaptionExtensions": "icns",
   "captionFontSize": "var(--font-smaller)",
@@ -366,5 +379,7 @@
   "captionLetterSpacing": "normal",
   "captionBorder": "none",
   "captionMarginTop": "4px",
-  "captionAlignment": "center"
+  "captionAlignment": "center",
+  "imageAlignment_cacheCleanupInterval": 3600000,
+  "imageAlignment_cacheLocation": "plugin"
 }

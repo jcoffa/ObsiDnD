@@ -42,12 +42,12 @@ A patchy leather bag with a face sewn into it. This was [[Session 17#The Party L
 - Seer Robot in a Net ([[Session 29#Garrison 's Back!|From Session 29]])
 - 12-pack of variety Globon Chill ([[Session 37#Dungeons and Drinking|From Session 37]])
 	- Includes a single *Euphoria*-flavour bottle
-- [[Black Ring of Selective Protection]]
+- [[Black Ring of Selective Protection]] ([[Session 40#Watch 1|From Session 40]])
 	- *[[The Collector]] and [[Kolvar]] are the only ones who know this is in the bag.*
 
 ### Scrolls
 
-*Scrolls that end with **(!`<lvl>`)** are both copy-able by [[Zrandovorski#Extra Spell Sources|Zrandovorski]] and he hasn't already added it to his spellbook yet.*
+*Scrolls that end with **(!`<level>`)** are both [[Zrandovorski#Extra Spell Sources|copy-able by Zrandovorski]] and he hasn't added it to his spellbook yet.*
 
 - Scroll of [*Hunger of Hadar*](https://5e.tools/spells.html#hunger%20of%20hadar_xphb) (now held by [[The Collector]])
 - Scroll of [*Darkness*](https://5e.tools/spells.html#darkness_xphb)
