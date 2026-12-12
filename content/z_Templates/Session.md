@@ -35,7 +35,7 @@ created: <% tp.date.now("YYYY-MM-DD HH:mm") %>
 
 <% tp.file.cursor() %>
 
-The party receives ??? XP, for a total of ??? XP! They're only ??? XP away from level ???!
+The party receives ??? XP, for a total of ??? XP! They're ??? XP away from level 7 (23,000 XP)!
 
 ## Recap
 
