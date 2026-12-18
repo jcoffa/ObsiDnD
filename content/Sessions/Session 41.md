@@ -32,9 +32,23 @@ created: 2026-12-11 19:11
 >
 >[[The Collector]]: I would be in bed by that point.
 
+>[!quote] [[Son]] Resonance
+>
+>[[NG]]: It's not my looks that are the problem, elves are naturally very graceful.
+>
+>[[Son]]: People think you're graceful?
+>
+>Also [[Son]]: THAT'S WHAT I SAID!... wait a minute.
+
 >[!quote] Sage
 >
 >(like *Mumford and Sons*) Mum, Father and [[Son]]s
+
+>[!quote] Excuse me, they're called MEXICANS
+>
+>Sage: What are aliens in DnD?
+>
+>Cameron: Huh?
 
 >[!quote] Son thinks its all milk
 >
@@ -44,11 +58,21 @@ created: 2026-12-11 19:11
 >
 >Cameron: Yeah, like, cucumber water! You know! A cucumber is a vegetable!
 
+>[!quote] No [[Zrandovorski]] credit here, that came from Joseph's soul
+>
+>[[Volo]]: How deep does it have to be to be a hole?
+>
+>Joseph: 2 inches.
+
 >[!quote] Why beat around the baby?
 >
 >[[The Collector]]: So there was a small, young child we expected to find here.
 >
 >[[Garrison]]: You mean a baby?
+
+>[!quote] Joseph (too far for most actually)
+>
+>I can't believe you reached it when it was 3 inches away, that's so far away dude.
 
 ## Notes
 
