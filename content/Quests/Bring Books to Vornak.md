@@ -13,3 +13,5 @@ created: 2026-08-28 23:38
 ## Details
 
 [[Vornak]] runs a church that has been converted into a library where he's been collecting ancient tomes and histories. If we can bring him any more he would be very thankful.
+
+- [[Tilly]] has acquired 1 tome: The New Scar & My Findings by [[Volo]]
