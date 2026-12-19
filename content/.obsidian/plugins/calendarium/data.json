@@ -1075,6 +1075,57 @@
             "order": ""
           },
           "type": "Date"
+        },
+        {
+          "name": "Tilly no longer has advantage on Perception checks.",
+          "description": "Ain't wild magic a bitch?",
+          "date": {
+            "day": 23,
+            "month": 0,
+            "year": 134
+          },
+          "id": "ID_6a6b1a5a3a9b",
+          "note": "Sessions/Session 42.md",
+          "category": null,
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Date"
+        },
+        {
+          "name": "Garrison is now affected by alcohol normally once again",
+          "description": "Ain't wild magic a bitch?",
+          "date": {
+            "day": 17,
+            "month": 1,
+            "year": 134
+          },
+          "id": "ID_08181b88bb69",
+          "note": "Sessions/Session 42.md",
+          "category": null,
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Date"
+        },
+        {
+          "name": "The Hero's Bane",
+          "description": null,
+          "date": {
+            "day": 17,
+            "month": 0,
+            "year": 134
+          },
+          "id": "ID_8ba939fa6908",
+          "note": "Sessions/Session 42.md",
+          "category": null,
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Date"
         }
       ],
       "categories": [],

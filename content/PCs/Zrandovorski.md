@@ -156,3 +156,15 @@ Every **Long Rest**, roll 2d20 and replace the numbers that are here with those 
 >
 >### Savras
 >The God of wizards, divination, fate, and truth in the Faerunian pantheon. Revered by my family for as far back as our history goes (and likely earlier). Some say our lineage was blessed by Savras directly, and contributes to our divinatory abilities. Our family is largely unconcerned with this trifling gossip; our dedication to his domain matters enough.
+
+>[!warning]- [[Session 42]] Stuff
+>
+>- The tapping continues for a bit before I see an Arcane Lock appear on the door. Sitting on the other side of the fire, removing his invisibility is the Rakshasa who has been tapping his claw on the bench.
+>	- He greets [[Zrandovorski]], and suggests that he does not call for help or else it will not end well for him and his friends. The Rakshasa wears mobster clothes, complete with pinstripe suit and mobster clothes.
+>	- He stares into the fire. What do you miss about the [[The Frozen March]]? Do you enjoy wandering the world, having no place to stay?
+>		- Despite spending a century there, [[The Frozen March]] is not his home, and his real home is not his anymore. But it will be. He will make it so.
+>- The Rakshasa seems to empathize with [[Zrandovorski]]'s loss of family, despite him playing only for himself.
+>- The Rakshasa asks which party members he likes; their positive qualities. Then turns around with asking about which party members he doesn't like; their qualities which bother him. [[Zrandovorski]] answers "All of them" for both questions (effectively).
+>- Then he asks what [[Zrandovorski]] thinks his own negative qualities. He thinks for a moment, and decides that it's his inaction. As an oracle, he's too used to being an observer. But now he must influence the world around him.
+>- He raises his hand to cast *Modify Memory* on [[Zrandovorski]]. He rolls a 13 on a Wis save as the Rakshasa disappears.
+>	- A vision in the fire of Gedak in chains. That is *ALL* that he remembers experiencing in this room, as his memory has been modified.

@@ -39,6 +39,8 @@ After 7 days, the hireling can provide *up to* 3 accurate pieces of information 
 
 - **Current research task:** [[Gobbo]]
 - **Date started on task (takes 7 days)**: Excelcium 134 - Growth's Dawn 29
+- **Potential future research topics**:
+	- Hag Glass ([[Session 42#They're Putting Magic in Craters Now]])
 
 >[!info]- Research History
 >
